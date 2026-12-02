@@ -1,0 +1,35 @@
+.tags-input-sugestoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 190px;
+  overflow-y: auto;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #d7e0f5;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.tags-input .tags-input-sugestoes button {
+  width: auto;
+  margin: 0;
+  padding: 5px 12px;
+  border: 1px solid #d7e0f5;
+  border-radius: 999px;
+  background: #f8fafd;
+  color: #102a52;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tags-input .tags-input-sugestoes button:hover {
+  background: #eaf1ff;
+  color: #1748dc;
+}
+
+.tags-input-sugestoes span {
+  color: #6b7a90;
+  font-size: 14.5px;
+}

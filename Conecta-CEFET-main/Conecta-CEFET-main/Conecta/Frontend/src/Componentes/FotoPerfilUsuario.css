@@ -1,0 +1,52 @@
+.foto-usuario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.foto-usuario-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.foto-usuario-botao {
+  padding: 5px 12px;
+  border: 1px solid #c9d8ff;
+  border-radius: 999px;
+  background: #fff;
+  color: #1748dc;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.foto-usuario-botao:hover { background: #eaf1ff; }
+.foto-usuario-botao input { display: none; }
+
+.foto-usuario-erro {
+  max-width: 160px;
+  margin: 0;
+  color: #b42318;
+  font-size: 12px;
+  text-align: center;
+}
+/* avatares com foto */
+.avatar-foto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.perfil-avatar,
+.profile-avatar,
+.pp-avatar,
+.post-avatar,
+.feed-item-avatar {
+  overflow: hidden;
+}

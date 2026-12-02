@@ -1,0 +1,81 @@
+.foto-usuario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.foto-usuario-bola {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.foto-usuario-bola .perfil-avatar {
+  margin: 0 !important;
+}
+
+.foto-usuario-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(16, 28, 56, 0.45);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+  border-radius: 50%;
+}
+
+.foto-usuario-bola:hover .foto-usuario-overlay {
+  opacity: 1;
+}
+
+.foto-usuario-lapis,
+.foto-usuario-remover {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #16264d;
+  cursor: pointer;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s, background 0.15s;
+}
+
+.foto-usuario-lapis:hover,
+.foto-usuario-remover:hover {
+  transform: scale(1.08);
+  background: #ffffff;
+}
+
+.foto-usuario-remover {
+  color: #c62828;
+}
+
+.foto-usuario-aviso {
+  margin: 0;
+  font-size: 12.5px;
+  color: #5b6b8c;
+}
+
+.foto-usuario-erro {
+  margin: 0;
+  font-size: 12.5px;
+  color: #c62828;
+}
